@@ -1,0 +1,6 @@
+{
+  "name": "Maria Rubatto Catholic School Portal",
+  "description": "Digital learning management system, student transcripts, academic calendar, assignments, and attendance tracking aligned with the Ethiopian national curriculum for Saint Maria Rubatto Catholic School in Addis Ababa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
